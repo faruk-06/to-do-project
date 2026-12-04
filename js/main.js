@@ -12,7 +12,7 @@ import {
   onDelete,
 } from "./ui.js";
 
-let tasks = []; // lives in memory only
+let tasks = [];
 
 async function loadTasks() {
   showLoading();
