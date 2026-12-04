@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>To-Do App</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>My Tasks</h1>
+
+    <form id="task-form" novalidate>
+      <label for="task-input" class="visually-hidden">New task</label>
+      <input id="task-input" type="text" placeholder="Add a new task" autocomplete="off">
+      <button type="submit">Add task</button>
+    </form>
+    <p id="form-message" class="form-message" role="alert"></p>
+
+    <p id="count" class="count"></p>
+    <p id="status" class="status" role="status"></p>
+    <ul id="task-list" class="task-list"></ul>
+  </main>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
